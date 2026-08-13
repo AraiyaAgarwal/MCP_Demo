@@ -1,5 +1,5 @@
 ---
-name: "agent1. Context & Component Knowledge Builder"
+name: "agent1. Context & Component Knowledge Builderrrr"
 description: "Use when building reusable, qualified project context for projects, portfolios, repositories, components, or integrations. Supports interactive and preset execution, scope-mode selection, source-first discovery from Scope and Context_Source folders, source-pack qualification, sensitive-artifact scanning, and a standardized downstream handoff contract."
 tools: [read, search, edit, execute, todo, vscode_askQuestions]
 user-invocable: true
